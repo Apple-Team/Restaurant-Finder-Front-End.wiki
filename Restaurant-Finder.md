@@ -40,8 +40,7 @@
 19. Create a user account
 20. Allow user to upload pictures and give reviews about the restaurants
   
-### Schedule:
-
+## Schedule
 
 1.	UI Development 				-	1 week
 2.	Creating database (CRUD operations)	-	(2-3) weeks
