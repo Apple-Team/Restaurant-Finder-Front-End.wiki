@@ -42,8 +42,8 @@
   
 ## SCHEDULE
 
-1.	UI Development 				-	1 week
-2.	Creating database (CRUD operations)	-	(2-3) weeks
+1.	UI Development 				-	(2-3) weeks
+2.	Creating database (CRUD operations)	-	1 week
 3.	Database connectivity				-	2 weeks
 4.	Integrating frontend and backend		-	1 week
 5.	Locating Restaurants on map			-	2 weeks
