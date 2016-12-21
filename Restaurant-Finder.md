@@ -1,4 +1,4 @@
-### TEAM MEMBERS
+## TEAM MEMBERS
 
 1. Sridevi Akondi
 
@@ -8,7 +8,7 @@
 
 4. L. Kshamitha
 
-### PROJECT PLAN
+## PROJECT PLAN
 
 ### Front End Major Tasks:
 
