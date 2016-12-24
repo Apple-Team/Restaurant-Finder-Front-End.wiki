@@ -38,7 +38,13 @@
 17. Rating for the restaurants based on the service
 18. Get directions of the selected restaurant from the current location
 19. Create a user account
-20. Allow user to upload pictures and give reviews about the restaurants
+20. Create an online food ordering filter for the example data
+
+###Risks involved:
+
+1. Connecting React components to Rest API
+2. Dealing with Relational as well as spatial databases
+3. Showing the location of the restaurants and their route on the map
   
 ## SCHEDULE
 
