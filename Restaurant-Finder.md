@@ -40,7 +40,7 @@
 19. Create a user account
 20. Create an online food ordering filter for the example data
 
-###Risks involved:
+###Risks Involved:
 
 1. Connecting React components to Rest API
 2. Dealing with Relational as well as spatial databases
