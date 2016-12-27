@@ -57,9 +57,10 @@
 ## SCHEDULE-
 
 1. UI Development for home page, administrators and the restaurants- (2-3) weeks
-2. Database connectivity  - 1 week (should be done alongside 1)
+2. Database connectivity - 1 week (should be done alongside 1)
 3. Creating database to store administrator details and their authentication - 1 week (should be done alongside 1) 
-2. Creating database (CRUD operations) (preferably using MySql or SQLite) - 1 ½ week (should be done alongside 1) 
+2. Creating database (CRUD operations) (preferably using MySql or SQLite) and retrieve the restaurants based on the 
+   filtering- 1 ½ week 
 5. Locating Restaurants on map - 2 ½ weeks
 3. Call functionality - 1 week
 4. Integrating frontend and backend - 1 week (should be done every 2 weeks to check the functionality of the modules) 
