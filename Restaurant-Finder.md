@@ -22,37 +22,42 @@
 8.	Show the homepage and Facebook page URL of the selected restaurant 
 9.	Create administrator UI for adding, deleting and updating restaurants
 
+**MLV:** Great. I think item 3, 4, 5, 6 can happen after 7. Make sure you have the basic functionality working before moving to more difficult functionality. Basic functionality for me is Show list, Show details, Show map. Filtering etc comes after.
+
+**MLV:** Consider adding a simple login for the administrator UI for managing restaurants.
 
 ### Back End Major Tasks:
 
 10.	Create a database for the example data
-11.	Identify the location of the user and store it in the database
+11.	Identify the location of the user and store it in the database **MLV:** No need to store the users location in the database, it is sent in the request when the user does a search.
 12.	Identify the restaurants on the map
 13.	Provide functionality to call
-14.	Update the database according to the modifications made by the administrator
+14.	Manage the database according to the modifications made by the administrator
 15.	Integrate front end and back end using REST API
 
+**MLV:** I think this section needs a little more work. What REST APIs will you need? Look at the other teams plan for inspiration 😄 
 
 ### Additional Tasks:
 
-17. Rating for the restaurants based on the service
-18. Get directions of the selected restaurant from the current location
-19. Create a user account
-20. Create an online food ordering filter for the example data
+16. Rating for the restaurants based on the service
+17. Get directions of the selected restaurant from the current location 
+18. Create a user account
+19. Create an online food ordering filter for the example data
 
-###Risks Involved:
-
-1. Connecting React components to Rest API
-2. Dealing with Relational as well as spatial databases
-3. Showing the location of the restaurants and their route on the map
+**MLV:** I think `Create a user account` should be at the top.
   
-## SCHEDULE
+## SCHEDULE-
 
 1. UI Development - (2-3) weeks
 2. Database connectivity - 2 weeks
 3. Creating database (CRUD operations) - 1 ½ week
 4. Integrating frontend and backend - 1 week
 5. Locating Restaurants on map - 2 ½ weeks
-6. Additional Tasks to complete - (2-3) weeks
+6. Additional Tasks to complete	- (2-3) weeks
+ 
+**MLV:** Will everything happen in serial or will you do some work in parallel? Can you please provide a little more details? What will you start with? What part of the UI?
+
+**MLV:** It looks like the understands the project, great. I like you to think a little more about what you will do and in what order. The front-end part looks good but you need to provide more details about the backend so I can see that you understand what you need to to. Think a little more about the schedule before our FaceTime meeting. Please update the plan and start on the implementation, good luck!
+
 
 
