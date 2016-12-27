@@ -31,7 +31,7 @@
 ### Back End Major Tasks:
 
 10.	Create a database for the example data
-11.	Create spatial database for storing restaurant locations
+11.	Create spatial database for storing the restaurant locations
 12.	Identify the location of the user and retrieve its nearby restaurants from the database **MLV:** No need to store the users location in the database, it is sent in the request when the user does a search.
 13.     REST APIs to dynamically store the registered administrators
 14.	REST APIs to manage the database according to the modifications(adding, deleting and updating restaurants) made by    
