@@ -48,13 +48,13 @@
 18. Create signup and login forms/popups for users and manage their details
 16. Rating for the restaurants based on the service
 17. Get directions of the selected restaurant from the current location on the map
-19. Create an online home delivery filter for the example data (A filter to display the home delivery restaurants near the  
-    location provided)    
+19. Create an online home delivery filter for the example data (A filter to display the home delivery 
+    restaurants near the location provided)    
     
 
 **MLV:** I think `Create a user account` should be at the top.
   
-## SCHEDULE-
+## SCHEDULE:
 
 1. UI Development for home page, administrators and the restaurants- (2-3) weeks
 2. Database connectivity - 1 week (should be done alongside 1)
